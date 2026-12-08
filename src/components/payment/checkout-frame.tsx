@@ -16,6 +16,7 @@ export function CheckoutFrame({ session, onSuccess, onFailure }: Props): React.J
   const iframe = useRef<HTMLIFrameElement>(null)
   const callbacks = useRef({ onSuccess, onFailure })
   const [isJqueryReady, setIsJqueryReady] = useState(false)
+  const [isAwaitingConfirmation, setIsAwaitingConfirmation] = useState(false)
   useEffect(() => {
     callbacks.current = { onSuccess, onFailure }
   }, [onSuccess, onFailure])
@@ -38,18 +39,20 @@ export function CheckoutFrame({ session, onSuccess, onFailure }: Props): React.J
       }
       if (!data || typeof data !== 'object') return
       const result = data as Record<string, unknown>
-      if (result.paymentId !== undefined && result.paymentId !== session.paymentId) return
+      if (result.paymentId !== session.paymentId) return
       if (result.success === true) {
         isComplete = true
         callbacks.current.onSuccess()
-      } else if (result.error || result.reason) {
+      } else if (result.pending === true) {
+        setIsAwaitingConfirmation(true)
+      } else if (result.error === true) {
         isComplete = true
         callbacks.current.onFailure()
       }
     }
     window.addEventListener('message', listener)
     const timeout = window.setTimeout(() => {
-      if (!isComplete) callbacks.current.onFailure()
+      if (!isComplete) setIsAwaitingConfirmation(true)
     }, 120_000)
     // Attach the result listener before submitting; cleanup cancels a dev remount.
     const submission = window.setTimeout(() => {
@@ -107,6 +110,7 @@ export function CheckoutFrame({ session, onSuccess, onFailure }: Props): React.J
           cred_type: '1',
           ...(session.thtk ? { new_process: '1', thtk: session.thtk } : {}),
           pdesc: session.paymentId,
+          meet_m_order_id: session.paymentId,
           success_url_address: '/api/tranzila/success',
           fail_url_address: '/api/tranzila/failure',
           notify_url_address: '/api/tranzila/notify',
@@ -122,6 +126,11 @@ export function CheckoutFrame({ session, onSuccess, onFailure }: Props): React.J
           <input key={name} type="hidden" name={name} value={value} />
         ))}
       </form>
+      {isAwaitingConfirmation && (
+        <p role="status" className="text-center text-sm text-neutral-600">
+          {he.invitationSending.paymentAwaitingConfirmation}
+        </p>
+      )}
       <iframe
         ref={iframe}
         name={'checkout-' + session.paymentId}

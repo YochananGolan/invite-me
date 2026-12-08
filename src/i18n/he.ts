@@ -968,6 +968,7 @@ export const he = {
       'כניסה לאירוע עם קוד QR',
     ],
     paymentTitle: 'תשלום עבור חבילת ההודעות',
+    paymentAwaitingConfirmation: 'ממתינים לאישור התשלום. אם כבר שילמתם, אין לנסות לשלם שוב.',
     paymentPending: 'השלימו את התשלום בחלון המאובטח.',
     paymentUnavailable: 'התשלום אינו זמין כרגע. נסו שוב מאוחר יותר.',
     paymentError: 'לא הצלחנו להתחיל את התשלום. נסו שוב.',

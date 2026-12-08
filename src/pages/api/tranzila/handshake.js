@@ -4,6 +4,7 @@ import { checkoutProduct, INVITATION_PLANS } from '../../../services/payment/pla
 import { isProviderTestModeEnabled } from '../../../lib/development/provider-test-mode'
 import { hasSuccessfulPayment } from '../../../lib/development/payment-access'
 import { CheckoutMode } from '../../../domain/checkout-mode'
+import { getTranzilaReportsConfig } from '../../../lib/payment/tranzila-report'
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'private, no-store')
@@ -87,7 +88,12 @@ export default async function handler(req, res) {
       return res.status(503).json({ error: 'Payment terminal credentials are not configured' })
     }
 
-    const readiness = await db.rpc('invitation_billing_ready')
+    if (!isTest && !getTranzilaReportsConfig())
+      return res.status(503).json({ error: 'Payment confirmation is not configured' })
+
+    const readiness = await db.rpc(
+      isTest ? 'invitation_billing_ready' : 'tranzila_verification_ready',
+    )
     if (readiness.error || readiness.data !== true)
       return res.status(503).json({ error: 'Payment fulfillment is not configured' })
 
@@ -100,13 +106,7 @@ export default async function handler(req, res) {
         currency: '1',
         description: plan.description,
         status: 'pending',
-        ...(isTest
-          ? {
-              transaction_data: {
-                provider_test_mode: true,
-              },
-            }
-          : {}),
+        transaction_data: isTest ? { provider_test_mode: true } : { provider_terminal: terminal },
       })
       .select('id')
       .single()
