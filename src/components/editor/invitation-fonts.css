@@ -1,0 +1,89 @@
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/fonts/invitations/playfairdisplay.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/invitations/poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/invitations/poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Assistant';
+  src: url('/fonts/invitations/assistant-Assistant[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Frank Ruhl Libre';
+  src: url('/fonts/invitations/frankruhllibre-FrankRuhlLibre[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Gveret Levin';
+  src: url('/fonts/invitations/gveretlevin-GveretLevin-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Heebo';
+  src: url('/fonts/invitations/heebo-Heebo[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/invitations/inter-Inter[opsz,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/fonts/invitations/opensans-OpenSans[wdth,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url('/fonts/invitations/schibstedgrotesk-SchibstedGrotesk[wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Tinos';
+  src: url('/fonts/invitations/tinos-Tinos-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Tinos';
+  src: url('/fonts/invitations/tinos-Tinos-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}

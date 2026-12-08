@@ -1,0 +1,48 @@
+.contact-form-cabinet > p {
+  line-height: 20px;
+}
+.contact-form-cabinet > p > span:first-child {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.contact-form-cabinet input,
+.contact-form-cabinet textarea,
+.contact-form-cabinet label {
+  font-size: 14px;
+}
+.contact-form-cabinet > button {
+  height: 42px;
+  cursor: pointer;
+}
+.contact-form-cabinet > button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+@media (min-width: 768px) {
+  .contact-form-cabinet > p {
+    margin-bottom: 102px;
+    line-height: 27px;
+  }
+  .contact-form-cabinet > div {
+    gap: 102px;
+  }
+  .contact-form-cabinet input,
+  .contact-form-cabinet textarea,
+  .contact-form-cabinet label {
+    font-size: 16px;
+  }
+  .contact-form-cabinet > button {
+    margin-top: 102px;
+  }
+}
+.contact-text-field {
+  position: relative;
+}
+.contact-text-field > label {
+  position: absolute;
+  inset-inline: 0;
+  bottom: calc(100% + 8px);
+}
+.contact-text-field > div {
+  padding-bottom: 0;
+}

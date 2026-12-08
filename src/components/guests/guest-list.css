@@ -1,0 +1,125 @@
+.guest-list-filter {
+  width: auto;
+  min-width: 0;
+}
+.guest-desktop-search {
+  position: relative;
+  flex-shrink: 0;
+  width: 85.103px;
+  transition: width 200ms ease;
+}
+.guest-desktop-search-field {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 8px);
+  z-index: 30;
+  width: min(340px, calc(100vw - 155px));
+  animation: guest-search-reveal 160ms ease-out;
+}
+@keyframes guest-search-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (min-width: 1440px) {
+  .guest-desktop-search.is-open {
+    width: 340px;
+  }
+  .guest-desktop-search.is-open > button {
+    visibility: hidden;
+  }
+  .guest-desktop-search-field {
+    top: 0;
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .guest-desktop-search {
+    transition: none;
+  }
+  .guest-desktop-search-field {
+    animation: none;
+  }
+}
+.app-mobile-header-row:has(.guest-list-search) > a,
+.app-mobile-header-row:has(.guest-list-search) > button {
+  visibility: hidden;
+}
+.guest-list-filter > button {
+  border: 0;
+  padding: 0;
+  gap: 5px;
+}
+.guest-list-filter > button > span:first-child {
+  color: var(--color-danger);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+}
+.guest-list-filter > button > span:last-child {
+  color: var(--color-primary);
+}
+.guest-list-cards dl {
+  text-align: start;
+}
+.guest-list-cards dt {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 14px;
+}
+.guest-list-cards dd {
+  margin-top: 5px;
+  font-size: 16px;
+  line-height: 19px;
+  min-height: 19px;
+}
+.guest-list-cards dl > div {
+  text-align: start;
+}
+.guest-list-table {
+  min-width: 1000px;
+  table-layout: fixed;
+}
+.guest-list-table th {
+  height: 60px;
+  border-bottom: 2px solid var(--color-danger);
+  font-weight: 500;
+  vertical-align: bottom;
+  padding: 0 0 10px 15px;
+  white-space: nowrap;
+}
+.guest-list-table td {
+  height: 51px;
+  border-bottom: 1px solid var(--color-neutral-600);
+  padding-inline-end: 15px;
+}
+.guest-list-table th:first-child,
+.guest-list-table td:first-child {
+  padding-inline-end: 10px;
+}
+/* Leave room for the keyboard focus ring inside the horizontal scroll container. */
+.guest-list-table :is(th, td):first-child:has([role='checkbox']) {
+  padding-inline-start: 4px;
+}
+.guest-list-table th:last-child {
+  padding: 0 0 10px;
+  text-align: center;
+}
+.guest-list-table td:last-child {
+  padding: 0;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .guest-list-filter > button > span:first-child {
+    font-size: 22px;
+    line-height: 32px;
+  }
+  .guest-list-table th:first-child {
+    width: auto;
+  }
+}

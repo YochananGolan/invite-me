@@ -1,0 +1,13 @@
+import { defineConfig, devices } from '@playwright/test'
+
+export default defineConfig({
+  testDir: './e2e',
+  testMatch: 'editor-interactions.spec.ts',
+  use: { baseURL: 'http://localhost:3000', ...devices['Desktop Chrome'], hasTouch: true },
+  webServer: {
+    command: 'npm run dev',
+    url: 'http://localhost:3000',
+    reuseExistingServer: true,
+    timeout: 180_000,
+  },
+})

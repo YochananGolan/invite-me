@@ -1,0 +1,5 @@
+project_id = "meet-m"
+
+# Auth invokes the hook before it issues a user JWT. The function verifies its signature.
+[functions.send-sms]
+verify_jwt = false

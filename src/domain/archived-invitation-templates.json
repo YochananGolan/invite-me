@@ -1,0 +1,481 @@
+[
+  {
+    "id": "figma-final-1618-5429-v1",
+    "sourceFile": "47niZL3vGMgiDiz0ddgzMD",
+    "sourceNode": "1618:5429",
+    "name": "Frame 77",
+    "eventType": "מסיבת אירוסין",
+    "width": 600,
+    "height": 1060,
+    "cropInset": 0,
+    "background": "/templates/final-2026-11/1618-5429/background.png",
+    "preview": "/templates/final-2026-11/1618-5429/preview.png",
+    "texts": [
+      {
+        "id": "1618:5438",
+        "content": "נשמח  לראותכם ולחגוג יחד!",
+        "x": 104,
+        "y": 946,
+        "width": 413,
+        "height": 52,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "LEFT",
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 1,
+        "segments": [
+          {
+            "start": 0,
+            "end": 25,
+            "font": {
+              "family": "Gveret Levin",
+              "style": "Regular"
+            },
+            "size": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.529411792755127,
+                  "g": 0.33725491166114807,
+                  "b": 0.10588235408067703
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": true
+      },
+      {
+        "id": "1618:5441",
+        "content": "{hallName}",
+        "x": 115,
+        "y": 839,
+        "width": 371,
+        "height": 41,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "CENTER",
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 0.5538167357444763,
+        "segments": [
+          {
+            "start": 0,
+            "end": 14,
+            "font": {
+              "family": "Heebo",
+              "style": "Medium",
+              "variationSettings": {
+                "wght": 500
+              }
+            },
+            "size": 30,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": true
+      },
+      {
+        "id": "1618:5442",
+        "content": "{hallAddress}",
+        "x": 115,
+        "y": 880,
+        "width": 371,
+        "height": 41,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "CENTER",
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 0.5538167357444763,
+        "segments": [
+          {
+            "start": 0,
+            "end": 25,
+            "font": {
+              "family": "Heebo",
+              "style": "Medium",
+              "variationSettings": {
+                "wght": 500
+              }
+            },
+            "size": 30,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": true
+      },
+      {
+        "id": "1618:5443",
+        "content": "שמחים ומתרגשים להזמין \nאתכם לחגוג איתנו \nאת מסיבת האירוסין שלנו",
+        "x": 89,
+        "y": 470,
+        "width": 423,
+        "height": 147,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "CENTER",
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 49
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 1,
+        "segments": [
+          {
+            "start": 0,
+            "end": 63,
+            "font": {
+              "family": "Heebo",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "size": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": false
+      },
+      {
+        "id": "1618:5444",
+        "content": "{coupleNames}",
+        "x": 184,
+        "y": 340,
+        "width": 233,
+        "height": 109,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "LEFT",
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 1,
+        "segments": [
+          {
+            "start": 0,
+            "end": 8,
+            "font": {
+              "family": "Gveret Levin",
+              "style": "Regular"
+            },
+            "size": 84,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.5288461446762085,
+                  "g": 0.3374468684196472,
+                  "b": 0.10678624361753464
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": true
+      },
+      {
+        "id": "1618:5445",
+        "content": "{date}",
+        "x": 91,
+        "y": 664,
+        "width": 419,
+        "height": 57,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "CENTER",
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 0.6398211717605591,
+        "segments": [
+          {
+            "start": 0,
+            "end": 10,
+            "font": {
+              "family": "Heebo",
+              "style": "Bold",
+              "variationSettings": {
+                "wght": 700
+              }
+            },
+            "size": 80.61746978759766,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.529411792755127,
+                  "g": 0.33725491166114807,
+                  "b": 0.10588235408067703
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": true
+      },
+      {
+        "id": "1618:5447",
+        "content": "{time}",
+        "x": 107,
+        "y": 764.99609375,
+        "width": 125,
+        "height": 35,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "CENTER",
+        "lineHeight": {
+          "unit": "AUTO"
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 0.4054271876811981,
+        "segments": [
+          {
+            "start": 0,
+            "end": 5,
+            "font": {
+              "family": "Heebo",
+              "style": "Regular",
+              "variationSettings": {
+                "wght": 400
+              }
+            },
+            "size": 49.86753845214844,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.529411792755127,
+                  "g": 0.33725491166114807,
+                  "b": 0.10588235408067703
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": true
+      },
+      {
+        "id": "1618:5449",
+        "content": "{hebrewDate}",
+        "x": 290.70458984375,
+        "y": 754.49609375,
+        "width": 81,
+        "height": 56,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "RIGHT",
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 27.69083595275879
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 0.5538167357444763,
+        "segments": [
+          {
+            "start": 0,
+            "end": 14,
+            "font": {
+              "family": "Heebo",
+              "style": "Bold",
+              "variationSettings": {
+                "wght": 700
+              }
+            },
+            "size": 22.15266990661621,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.529411792755127,
+                  "g": 0.33725491166114807,
+                  "b": 0.10588235408067703
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": false
+      },
+      {
+        "id": "1618:5451",
+        "content": "{weekday}",
+        "x": 430.4091796875,
+        "y": 754.49609375,
+        "width": 63,
+        "height": 56,
+        "matrix": [
+          [1, 0],
+          [0, 1]
+        ],
+        "align": "RIGHT",
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 27.69083595275879
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "opacity": 1,
+        "strokeWidth": 0.5538167357444763,
+        "segments": [
+          {
+            "start": 0,
+            "end": 11,
+            "font": {
+              "family": "Heebo",
+              "style": "Bold",
+              "variationSettings": {
+                "wght": 700
+              }
+            },
+            "size": 22.15266990661621,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.529411792755127,
+                  "g": 0.33725491166114807,
+                  "b": 0.10588235408067703
+                },
+                "boundVariables": {}
+              }
+            ],
+            "decoration": "NONE"
+          }
+        ],
+        "noWrap": false
+      }
+    ]
+  }
+]

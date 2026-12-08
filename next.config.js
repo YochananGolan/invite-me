@@ -1,31 +1,22 @@
-const path = require('path');
-
+/** @type {import('next').NextConfig} */
 module.exports = {
-  /** Short alias → same handler as dev-whatsapp-template (POST body preserved with 307). */
-  async redirects() {
-    return [
-      {
-        source: '/api/greenapi/dev-send-event-invite',
-        destination: '/api/greenapi/dev-whatsapp-template',
-        permanent: false,
-      },
-    ];
-  },
   async rewrites() {
     return {
-      // beforeFiles = רץ לפני קבצים סטטיים. ברירת מחדל (מערך) = afterFiles = רץ אחרי,
-      // ולכן הקובץ הסטטי נשלח קודם עם octet-stream ומופעיל הורדה.
+      // beforeFiles runs before static files, so the Apple Pay domain-association
+      // request is served by the API route (correct content-type) instead of the
+      // raw static file (which would trigger an octet-stream download).
       beforeFiles: [
         {
           source: '/.well-known/apple-developer-merchantid-domain-association',
           destination: '/api/apple-pay-file',
         },
       ],
-    };
+    }
   },
   env: {
-    SUPABASE_URL: process.env.SUPABASE_URL,
-    SUPABASE_ANON_KEY: process.env.SUPABASE_ANON_KEY,
+    // Canonical public Supabase values the browser needs. The transitional
+    // SUPABASE_URL / SUPABASE_ANON_KEY aliases were removed in F4 once no
+    // transferred handler read them.
     NEXT_PUBLIC_SUPABASE_URL: process.env.NEXT_PUBLIC_SUPABASE_URL,
     NEXT_PUBLIC_SUPABASE_ANON_KEY: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
   },
@@ -37,17 +28,15 @@ module.exports = {
       },
     ],
   },
-  // Turbopack configuration (Next.js 16+)
-  turbopack: {},
-  webpack: (config) => {
-    // Ensure only one copy of React is bundled to avoid invalid hook errors
-    config.resolve.alias = {
-      ...(config.resolve.alias || {}),
-      react: path.resolve(__dirname, './node_modules/react'),
-      'react-dom': path.resolve(__dirname, './node_modules/react-dom'),
-      'react/jsx-runtime': path.resolve(__dirname, './node_modules/react/jsx-runtime.js'),
-      'react/jsx-dev-runtime': path.resolve(__dirname, './node_modules/react/jsx-dev-runtime.js'),
-    };
-    return config;
-  },
-};
+  // NOTE on the legacy React single-copy webpack alias (legacy next.config.js
+  // hard-aliased react/react-dom/jsx-runtime to ./node_modules/react):
+  // deliberately NOT carried forward. Under the App Router, Next 16 injects its
+  // own vendored React for Server Components (next/dist/compiled/react); the hard
+  // path alias collides with that vendored copy and throws "invalid hook call"
+  // (verified: GET / -> 500 "more than one copy of React" with the alias in
+  // place). The design (§5.5) ties the alias to `npm ls react react-dom` evidence
+  // and allows dropping it when the tree already resolves a single React — which
+  // it does here (react@19.3.0 / react-dom@19.3.0, single resolved version). The
+  // legacy alias was safe only under the Pages Router; it is unnecessary (and
+  // harmful) for App Router + Next 16.
+}

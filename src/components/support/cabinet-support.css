@@ -1,0 +1,71 @@
+.cabinet-guides-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
+}
+.cabinet-tutorial-card {
+  min-width: 0;
+  overflow: hidden;
+}
+.cabinet-tutorial-image {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.cabinet-tutorial-gradient {
+  position: absolute;
+  right: 0;
+  bottom: -0.12%;
+  width: 101.71%;
+  height: 74%;
+  background: linear-gradient(to bottom, transparent, white 74.038%);
+}
+.cabinet-tutorial-caption {
+  top: 86.08%;
+  right: 2.445%;
+  width: 100%;
+}
+.cabinet-tutorial-caption h2 {
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}
+.cabinet-tutorial-play {
+  position: absolute;
+  top: 38.74%;
+  left: 44.01%;
+  width: 51px;
+  height: 50px;
+  transform: scale(0.80684);
+  transform-origin: top left;
+}
+@media (min-width: 600px) {
+  .cabinet-guides-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 768px) {
+  .cabinet-guides-grid {
+    gap: 40px;
+  }
+  .cabinet-tutorial-play {
+    transform: none;
+  }
+}
+@media (min-width: 1100px) {
+  .cabinet-guides-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1600px) {
+  .cabinet-guides-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1920px) {
+  .cabinet-guides-grid {
+    grid-template-columns: repeat(4, 409px);
+    justify-content: space-between;
+  }
+}

@@ -1,0 +1,32 @@
+.saved-invitation-picture {
+  padding-top: 20px;
+  padding-bottom: 18px;
+}
+.saved-invitation-image {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: 100%;
+  max-height: calc(100dvh - 119px);
+}
+.saved-invitation-footer {
+  height: 81px;
+  padding-top: 18px;
+  padding-bottom: 21px;
+}
+@media (max-width: 767px) {
+  .saved-invitation-picture {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+  .saved-invitation-image {
+    width: 100%;
+    height: auto;
+    max-height: calc(100dvh - 214px);
+  }
+  .saved-invitation-footer {
+    height: 72px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+}
