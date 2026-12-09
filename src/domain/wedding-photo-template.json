@@ -1,0 +1,691 @@
+{
+  "id": "figma-1510-30-v1",
+  "sourceNode": "1510:30",
+  "eventType": "חתונה",
+  "width": 1754,
+  "height": 2480,
+  "background": "/templates/wedding-photo/background.webp",
+  "preview": "/templates/wedding-photo/preview.webp",
+  "foreground": "/templates/wedding-photo/foreground.png",
+  "photos": [
+    {
+      "id": "wedding-couple",
+      "source": "/templates/wedding-photo/photo.png",
+      "x": -16,
+      "y": 0,
+      "width": 1791,
+      "height": 1464,
+      "feather": 0.16
+    }
+  ],
+  "texts": [
+    {
+      "id": "1525:230",
+      "content": "{hallName}",
+      "x": 425,
+      "y": 2163.931640625,
+      "width": 513,
+      "height": 67,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "CENTER",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 15,
+          "font": {
+            "family": "Playfair Display",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "size": 50.38800048828125,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:231",
+      "content": "{hallAddress}",
+      "x": 697,
+      "y": 2260.91015625,
+      "width": 506,
+      "height": 54,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "CENTER",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 27,
+          "font": {
+            "family": "Playfair Display",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "size": 40.79999923706055,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:234",
+      "content": "{year}",
+      "x": 1117,
+      "y": 2045.779296875,
+      "width": 179,
+      "height": 109,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "RIGHT",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 2,
+          "font": {
+            "family": "Poppins",
+            "style": "Regular"
+          },
+          "size": 72.52999877929688,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "font": {
+            "family": "Poppins",
+            "style": "Bold"
+          },
+          "size": 72.52999877929688,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:237",
+      "content": "Th",
+      "x": 1114,
+      "y": 2017.349609375,
+      "width": 48,
+      "height": 61,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "RIGHT",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 2,
+          "font": {
+            "family": "Poppins",
+            "style": "Regular"
+          },
+          "size": 40.40999984741211,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:240",
+      "content": "I",
+      "x": 815.5,
+      "y": 1927.4599609375,
+      "width": 34,
+      "height": 205,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "CENTER",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 1,
+          "font": {
+            "family": "Poppins",
+            "style": "Regular"
+          },
+          "size": 136.3800048828125,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.6196078658103943,
+                "g": 0.3803921639919281,
+                "b": 0.21176470816135406
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:244",
+      "content": "{day}",
+      "x": 838,
+      "y": 1887.89990234375,
+      "width": 97,
+      "height": 142,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "CENTER",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 2,
+          "font": {
+            "family": "Playfair Display",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "size": 106.52999877929688,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:245",
+      "content": "{month}",
+      "x": 889.5,
+      "y": 2085.33203125,
+      "width": 137,
+      "height": 95,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "CENTER",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 4,
+          "font": {
+            "family": "Playfair Display",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "size": 71.0199966430664,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:248",
+      "content": "I",
+      "x": 1058.5,
+      "y": 1927.4599609375,
+      "width": 34,
+      "height": 205,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "CENTER",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 1,
+          "font": {
+            "family": "Poppins",
+            "style": "Regular"
+          },
+          "size": 136.3800048828125,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.6196078658103943,
+                "g": 0.3803921639919281,
+                "b": 0.21176470816135406
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:251",
+      "content": "{time}",
+      "x": 597,
+      "y": 2046.5703125,
+      "width": 190,
+      "height": 109,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "RIGHT",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 5,
+          "font": {
+            "family": "Poppins",
+            "style": "Bold"
+          },
+          "size": 72.52999877929688,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:254",
+      "content": "at.",
+      "x": 745,
+      "y": 2015.169921875,
+      "width": 51,
+      "height": 61,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "RIGHT",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 3,
+          "font": {
+            "family": "Poppins",
+            "style": "Regular"
+          },
+          "size": 40.40999984741211,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.5686274766921997,
+                "g": 0.3294117748737335,
+                "b": 0.1568627506494522
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:266",
+      "content": "SAVE THE DATE",
+      "x": 687.509765625,
+      "y": 1512.080078125,
+      "width": 485,
+      "height": 84,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "LEFT",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 13,
+          "font": {
+            "family": "Playfair Display",
+            "style": "Bold",
+            "variationSettings": {
+              "wght": 700
+            }
+          },
+          "size": 63.279998779296875,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.6431372761726379,
+                "g": 0.33725491166114807,
+                "b": 0.125490203499794
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    },
+    {
+      "id": "1525:269",
+      "content": "{coupleNames}",
+      "x": 589.5,
+      "y": 1595.85986328125,
+      "width": 740,
+      "height": 256,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "LEFT",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 9,
+          "font": {
+            "family": "Gveret Levin",
+            "style": "Regular"
+          },
+          "size": 196.9600067138672,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.6196078658103943,
+                "g": 0.3803921639919281,
+                "b": 0.21176470816135406
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "stroke": "#FFFFFF",
+      "strokeWidth": 10,
+      "noWrap": true
+    },
+    {
+      "id": "1525:272",
+      "content": "Invite You to Celebrate",
+      "x": 740.9697265625,
+      "y": 1464,
+      "width": 370,
+      "height": 48,
+      "matrix": [
+        [1, 0],
+        [0, 1]
+      ],
+      "align": "LEFT",
+      "lineHeight": {
+        "unit": "AUTO"
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "opacity": 1,
+      "segments": [
+        {
+          "start": 0,
+          "end": 23,
+          "font": {
+            "family": "Playfair Display",
+            "style": "Regular",
+            "variationSettings": {
+              "wght": 400
+            }
+          },
+          "size": 36.380001068115234,
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "blendMode": "NORMAL",
+              "color": {
+                "r": 0.4000000059604645,
+                "g": 0.21176470816135406,
+                "b": 0.03921568766236305
+              },
+              "boundVariables": {}
+            }
+          ],
+          "decoration": "NONE"
+        }
+      ],
+      "noWrap": true
+    }
+  ]
+}

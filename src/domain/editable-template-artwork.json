@@ -1,0 +1,1437 @@
+{
+  "figma-final-1498-698-v1": {
+    "background": "/templates/editable-2026-11/1498-698/background.png",
+    "decorations": [
+      {
+        "id": "1498:701",
+        "name": "frame",
+        "source": "/templates/editable-2026-11/1498-698/1498-701.png",
+        "x": 28,
+        "y": 32,
+        "width": 544,
+        "height": 996,
+        "order": 0,
+        "isLocked": false
+      },
+      {
+        "id": "1498:703",
+        "name": "panel",
+        "source": "/templates/editable-2026-11/1498-698/1498-703.png",
+        "isLocked": false,
+        "x": 65,
+        "y": 71,
+        "width": 470,
+        "height": 918,
+        "order": 1
+      },
+      {
+        "id": "1498:705",
+        "name": "flowers-top",
+        "source": "/templates/editable-2026-11/1498-698/1498-705-full.png",
+        "usesBoundingBox": true,
+        "x": 327,
+        "y": 44,
+        "width": 316,
+        "height": 337,
+        "order": 2,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 327,
+          "y": 44,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:749",
+        "name": "flowers-bottom",
+        "source": "/templates/editable-2026-11/1498-698/1498-749-full.png",
+        "usesBoundingBox": true,
+        "x": 3,
+        "y": 660,
+        "width": 197,
+        "height": 403,
+        "order": 3,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 3,
+          "y": 660,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:809",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1498-698/1498-809.png",
+        "usesBoundingBox": true,
+        "x": 256,
+        "y": 330,
+        "width": 111,
+        "height": 3,
+        "order": 4,
+        "isLocked": false
+      },
+      {
+        "id": "1498:810",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1498-698/1498-810.png",
+        "usesBoundingBox": true,
+        "x": 256,
+        "y": 713,
+        "width": 111,
+        "height": 3,
+        "order": 5,
+        "isLocked": false
+      },
+      {
+        "id": "1498:823",
+        "name": "tefillin-illustration",
+        "source": "/templates/editable-2026-11/1498-698/1498-823.png",
+        "usesBoundingBox": true,
+        "x": 163,
+        "y": 839,
+        "width": 367,
+        "height": 172,
+        "order": 6,
+        "isLocked": false
+      }
+    ],
+    "artworkRevision": 1
+  },
+  "figma-final-1498-1388-v1": {
+    "background": "/templates/editable-2026-11/1498-1388/background.png",
+    "artworkRevision": 4,
+    "decorations": [
+      {
+        "id": "1498:1390",
+        "name": "photo-shadow",
+        "source": "/templates/editable-2026-11/1498-1388/1498-1390.png",
+        "usesBoundingBox": true,
+        "x": 102,
+        "y": 248,
+        "width": 410,
+        "height": 408,
+        "order": 0,
+        "isLocked": false
+      },
+      {
+        "id": "1498:1392",
+        "name": "Rectangle",
+        "source": "/templates/editable-2026-11/1498-1388/1498-1392-full.png",
+        "usesBoundingBox": true,
+        "x": -105,
+        "y": 85,
+        "width": 787,
+        "height": 704,
+        "order": 1,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 39,
+          "y": 147,
+          "revision": 3
+        }
+      },
+      {
+        "id": "1498:1404",
+        "name": "photo-ring",
+        "source": "/templates/editable-2026-11/1498-1388/1498-1404.png",
+        "x": 104,
+        "y": 224,
+        "width": 392,
+        "height": 391,
+        "order": 3,
+        "isLocked": false
+      },
+      {
+        "id": "1498:1407",
+        "name": "text-ornament",
+        "source": "/templates/editable-2026-11/1498-1388/1498-1407.png",
+        "usesBoundingBox": true,
+        "x": 211,
+        "y": 905,
+        "width": 178,
+        "height": 14,
+        "order": 4,
+        "isLocked": false
+      },
+      {
+        "id": "1498:1416",
+        "name": "Rectangle",
+        "source": "/templates/editable-2026-11/1498-1388/1498-1416.png",
+        "usesBoundingBox": true,
+        "x": 68,
+        "y": 190,
+        "width": 191,
+        "height": 192,
+        "order": 5,
+        "isLocked": false
+      },
+      {
+        "id": "1498:1417",
+        "name": "Rectangle",
+        "source": "/templates/editable-2026-11/1498-1388/1498-1417.png",
+        "usesBoundingBox": true,
+        "x": 384,
+        "y": 520,
+        "width": 87,
+        "height": 91,
+        "order": 6,
+        "isLocked": false
+      },
+      {
+        "id": "1498:1418",
+        "name": "gold-frame",
+        "source": "/templates/editable-2026-11/1498-1388/1498-1418.png",
+        "x": 19,
+        "y": 19,
+        "width": 562,
+        "height": 1022,
+        "order": 7,
+        "isLocked": false
+      }
+    ],
+    "photoOrder": 2
+  },
+  "figma-final-1498-1500-v1": {
+    "background": "/templates/editable-2026-11/1498-1500/background.png",
+    "decorations": [
+      {
+        "id": "1498:1503",
+        "name": "lamp-light-rays",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1503-full.png",
+        "x": -156,
+        "y": 68,
+        "width": 911,
+        "height": 863,
+        "order": 0,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 0,
+          "y": 79,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1513",
+        "name": "sparkles",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1513.png",
+        "x": 134,
+        "y": 137,
+        "width": 324,
+        "height": 747,
+        "order": 1,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1498:1600",
+        "name": "shadows",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1600.png",
+        "x": 0,
+        "y": 9,
+        "width": 600,
+        "height": 980,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1498:1602",
+        "name": "floor-shadows",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1602.png",
+        "x": 19,
+        "y": 958,
+        "width": 570,
+        "height": 62,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1498:1606",
+        "name": "curtains-valance-lamp-tiebacks",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1606.png",
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 956,
+        "order": 4,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1498:1609",
+        "name": "10293244 1",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1609-full.png",
+        "x": -2,
+        "y": 228,
+        "width": 609,
+        "height": 167,
+        "order": 5,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 7,
+          "y": 230,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1622",
+        "name": "lamp-glow-on-curtains",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1622-full.png",
+        "x": -12,
+        "y": -183,
+        "width": 623,
+        "height": 575,
+        "order": 6,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 0,
+          "y": 0,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1625",
+        "name": "balloons-clouds-monkeys-bows",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1625.png",
+        "x": 0,
+        "y": 106,
+        "width": 600,
+        "height": 569,
+        "order": 7,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1498:1627",
+        "name": "carousel-horse",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1627.png",
+        "x": 28,
+        "y": 677,
+        "width": 203,
+        "height": 301,
+        "order": 8,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1498:1629",
+        "name": "Rectangle",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1629-full.png",
+        "x": 3,
+        "y": -3,
+        "width": 600,
+        "height": 345,
+        "order": 9,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 3,
+          "y": 0,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1630",
+        "name": "rocking-horse",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1630.png",
+        "x": 420,
+        "y": 883,
+        "width": 166,
+        "height": 137,
+        "order": 10,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1498:1632",
+        "name": "ornament",
+        "source": "/templates/editable-2026-11/1498-1500/1498-1632.png",
+        "x": 182,
+        "y": 395,
+        "width": 236,
+        "height": 9,
+        "order": 11,
+        "isLocked": false,
+        "usesBoundingBox": false
+      }
+    ],
+    "artworkRevision": 1
+  },
+  "figma-final-1498-1647-v1": {
+    "background": "/templates/editable-2026-11/1498-1647/background.png",
+    "decorations": [
+      {
+        "id": "1498:1655",
+        "name": "Frame 19",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1655.png",
+        "x": 59,
+        "y": 464,
+        "width": 480,
+        "height": 450,
+        "order": 1,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1498:1664",
+        "name": "Frame 20",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1664.png",
+        "x": 59,
+        "y": 38,
+        "width": 480,
+        "height": 451,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1498:1674-top",
+        "name": "date-block-top",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1674-top.png",
+        "x": 103,
+        "y": 506,
+        "width": 387,
+        "height": 2,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1498:1676",
+        "name": "date-block-separator-1",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1676.png",
+        "x": 256,
+        "y": 520,
+        "width": 2,
+        "height": 39,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 102,
+          "y": 520,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1498:1674-bottom",
+        "name": "date-block-bottom",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1674-bottom.png",
+        "x": 103,
+        "y": 572,
+        "width": 387,
+        "height": 1,
+        "order": 4,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1498:1678",
+        "name": "date-block-separator-2",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1678.png",
+        "x": 396,
+        "y": 520,
+        "width": 2,
+        "height": 39,
+        "order": 4,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 102,
+          "y": 520,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1498:1680",
+        "name": "pram",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1680.png",
+        "x": 428,
+        "y": 780,
+        "width": 168,
+        "height": 174,
+        "order": 5,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1498:1682",
+        "name": "bunting-garland",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1682-full.png",
+        "x": 0,
+        "y": -16,
+        "width": 611,
+        "height": 129,
+        "order": 6,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 4,
+          "y": 0,
+          "revision": 2
+        }
+      },
+      {
+        "id": "1498:1687",
+        "name": "balloons",
+        "source": "/templates/editable-2026-11/1498-1647/1498-1687-full.png",
+        "x": -52,
+        "y": 104,
+        "width": 195,
+        "height": 581,
+        "order": 7,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 0,
+          "y": 117,
+          "revision": 2
+        }
+      }
+    ],
+    "artworkRevision": 3
+  },
+  "figma-final-1498-1695-v1": {
+    "background": "/templates/editable-2026-11/1498-1695/background.png",
+    "decorations": [
+      {
+        "id": "1498:1700",
+        "name": "Blurred Background Floral Arrangement",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1700-full.png",
+        "x": 255,
+        "y": -334,
+        "width": 229,
+        "height": 433,
+        "order": 0,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 255,
+          "y": 0,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1703",
+        "name": "Loose Rose Petals on Table",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1703-full.png",
+        "x": 430,
+        "y": 1042,
+        "width": 202,
+        "height": 245,
+        "order": 1,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 497,
+          "y": 1042,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1705",
+        "name": "Hammered Brass Bowl with Rose Petals",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1705-full.png",
+        "x": 591,
+        "y": 868,
+        "width": 210,
+        "height": 473,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 591,
+          "y": 962,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1706",
+        "name": "Lace Cloth with Hebrew Text",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1706-full.png",
+        "x": 591,
+        "y": 487,
+        "width": 210,
+        "height": 392,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 591,
+          "y": 741,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1708",
+        "name": "Illuminated Hebrew Text Panel",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1708-full.png",
+        "x": -127,
+        "y": -334,
+        "width": 325,
+        "height": 572,
+        "order": 4,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 0,
+          "y": 0,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1709",
+        "name": "Crystal Vase with Ranunculus Flowers",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1709-full.png",
+        "x": 509,
+        "y": 115,
+        "width": 292,
+        "height": 459,
+        "order": 5,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 509,
+          "y": 140,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1710",
+        "name": "Arched Decorative Sign",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1710.png",
+        "x": 20,
+        "y": 53,
+        "width": 561,
+        "height": 931,
+        "order": 6,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1498:1711",
+        "name": "Rectangle 9",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1711.png",
+        "x": 301,
+        "y": 982,
+        "width": 277,
+        "height": 5,
+        "order": 7,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1498:1712",
+        "name": "Large Braided Challah Bread",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1712-full.png",
+        "x": -49,
+        "y": 813,
+        "width": 406,
+        "height": 309,
+        "order": 8,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 0,
+          "y": 813,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1498:1713",
+        "name": "Dried Floral Arrangement",
+        "source": "/templates/editable-2026-11/1498-1695/1498-1713-full.png",
+        "x": -54,
+        "y": 141,
+        "width": 182,
+        "height": 556,
+        "order": 9,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 0,
+          "y": 141,
+          "revision": 0
+        }
+      }
+    ],
+    "artworkRevision": 1
+  },
+  "figma-final-1617-133-v1": {
+    "background": "/templates/editable-2026-11/1617-133/background.png",
+    "decorations": [
+      {
+        "id": "1617:134",
+        "name": "Rectangle 10",
+        "source": "/templates/editable-2026-11/1617-133/1617-134.png",
+        "x": 29,
+        "y": 29,
+        "width": 542,
+        "height": 1002,
+        "order": 0,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1617:143",
+        "name": "3d-cartoon-gradient-balloon-set 1",
+        "source": "/templates/editable-2026-11/1617-133/1617-143-full.png",
+        "x": 393,
+        "y": -1,
+        "width": 415,
+        "height": 693,
+        "order": 1,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 442,
+          "y": 46,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1617:144",
+        "name": "3d-cartoon-gradient-balloon-set 2",
+        "source": "/templates/editable-2026-11/1617-133/1617-144-full.png",
+        "x": -128,
+        "y": 635,
+        "width": 312,
+        "height": 657,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 19,
+          "y": 656,
+          "revision": 1
+        },
+        "previousPositions": [
+          {
+            "x": 0,
+            "y": 661,
+            "revision": 0
+          }
+        ]
+      },
+      {
+        "id": "1617:145",
+        "name": "Clip path group",
+        "source": "/templates/editable-2026-11/1617-133/1617-145.png",
+        "x": 276,
+        "y": 196,
+        "width": 49,
+        "height": 53,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1617:149",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-133/1617-149.png",
+        "x": 192,
+        "y": 362,
+        "width": 216,
+        "height": 21,
+        "order": 4,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1617:150",
+        "name": "Clip path group",
+        "source": "/templates/editable-2026-11/1617-133/1617-150.png",
+        "x": 83,
+        "y": 418,
+        "width": 28,
+        "height": 28,
+        "order": 5,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1617:154",
+        "name": "Clip path group",
+        "source": "/templates/editable-2026-11/1617-133/1617-154.png",
+        "x": 75,
+        "y": 441,
+        "width": 18,
+        "height": 18,
+        "order": 6,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1617:158",
+        "name": "Clip path group",
+        "source": "/templates/editable-2026-11/1617-133/1617-158.png",
+        "x": 163,
+        "y": 774,
+        "width": 274,
+        "height": 24,
+        "order": 7,
+        "isLocked": false,
+        "usesBoundingBox": true
+      }
+    ],
+    "artworkRevision": 2
+  },
+  "figma-final-1617-162-v1": {
+    "background": "/templates/editable-2026-11/1617-162/background.png",
+    "decorations": [
+      {
+        "id": "1617:163",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-163-full.png",
+        "x": 530,
+        "y": 717,
+        "width": 76,
+        "height": 77,
+        "order": 0,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 531,
+          "y": 717,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1617:164",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-164-full.png",
+        "x": -152,
+        "y": 794,
+        "width": 262,
+        "height": 268,
+        "order": 1,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 0,
+          "y": 949,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1617:165",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-165-full.png",
+        "x": -152,
+        "y": 658,
+        "width": 396,
+        "height": 404,
+        "order": 2,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 0,
+          "y": 813,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1617:166",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-166-full.png",
+        "x": 136,
+        "y": 923,
+        "width": 139,
+        "height": 139,
+        "order": 3,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 136,
+          "y": 923,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1617:167",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-167-full.png",
+        "x": -6,
+        "y": 224,
+        "width": 98,
+        "height": 100,
+        "order": 4,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 0,
+          "y": 230,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1617:168",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-168-full.png",
+        "x": -6,
+        "y": -9,
+        "width": 137,
+        "height": 281,
+        "order": 5,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 0,
+          "y": 0,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1617:169",
+        "name": "Group",
+        "source": "/templates/editable-2026-11/1617-162/1617-169.png",
+        "x": 52,
+        "y": 25,
+        "width": 175,
+        "height": 71,
+        "order": 6,
+        "isLocked": false
+      },
+      {
+        "id": "1617:216",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-216.png",
+        "x": 481,
+        "y": 44,
+        "width": 55,
+        "height": 28,
+        "order": 7,
+        "isLocked": false
+      },
+      {
+        "id": "1617:217",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-217.png",
+        "x": 489,
+        "y": 25,
+        "width": 39,
+        "height": 39,
+        "order": 8,
+        "isLocked": false
+      },
+      {
+        "id": "1617:218",
+        "name": "Vector",
+        "source": "/templates/editable-2026-11/1617-162/1617-218.png",
+        "x": 499,
+        "y": 36,
+        "width": 18,
+        "height": 18,
+        "order": 9,
+        "isLocked": false
+      },
+      {
+        "id": "1617:237",
+        "name": "Frame 66",
+        "source": "/templates/editable-2026-11/1617-162/1617-237.png",
+        "x": 518,
+        "y": 340,
+        "width": 37,
+        "height": 35,
+        "order": 11,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 518,
+          "y": 328,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1617:242",
+        "name": "Frame 67",
+        "source": "/templates/editable-2026-11/1617-162/1617-242.png",
+        "x": 518,
+        "y": 429,
+        "width": 37,
+        "height": 35,
+        "order": 12,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 518,
+          "y": 328,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1617:247",
+        "name": "Frame 68",
+        "source": "/templates/editable-2026-11/1617-162/1617-247.png",
+        "x": 518,
+        "y": 518,
+        "width": 37,
+        "height": 35,
+        "order": 13,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 518,
+          "y": 328,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1617:252",
+        "name": "Frame 69",
+        "source": "/templates/editable-2026-11/1617-162/1617-252.png",
+        "x": 518,
+        "y": 607,
+        "width": 37,
+        "height": 35,
+        "order": 14,
+        "isLocked": false,
+        "previousPosition": {
+          "x": 518,
+          "y": 328,
+          "revision": 1
+        }
+      }
+    ],
+    "artworkRevision": 2
+  },
+  "figma-final-1618-5429-v1": {
+    "background": "/templates/editable-2026-11/1618-5429/background.png",
+    "backgroundCropBottom": 8,
+    "decorations": [
+      {
+        "id": "1618:5433",
+        "name": "rings-group",
+        "source": "/templates/editable-2026-11/1618-5429/1618-5433.png",
+        "x": 188,
+        "y": 234,
+        "width": 227,
+        "height": 212,
+        "order": 0,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5439",
+        "name": "magnific__make-these-leaves-in-gold-texture__90120 1",
+        "source": "/templates/editable-2026-11/1618-5429/1618-5439.png",
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 454,
+        "order": 1,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1618:5446-top",
+        "name": "date-block-top",
+        "source": "/templates/editable-2026-11/1618-5429/1618-5446-top.png",
+        "x": 107,
+        "y": 749,
+        "width": 387,
+        "height": 1,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5448",
+        "name": "date-block-separator-1",
+        "source": "/templates/editable-2026-11/1618-5429/1618-5448.png",
+        "x": 260,
+        "y": 763,
+        "width": 2,
+        "height": 39,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 106,
+          "y": 763,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1618:5446-bottom",
+        "name": "date-block-bottom",
+        "source": "/templates/editable-2026-11/1618-5429/1618-5446-bottom.png",
+        "x": 107,
+        "y": 815,
+        "width": 387,
+        "height": 1,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5450",
+        "name": "date-block-separator-2",
+        "source": "/templates/editable-2026-11/1618-5429/1618-5450.png",
+        "x": 400,
+        "y": 763,
+        "width": 2,
+        "height": 39,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 106,
+          "y": 763,
+          "revision": 0
+        }
+      }
+    ],
+    "artworkRevision": 1
+  },
+  "figma-final-1618-5452-v1": {
+    "background": "/templates/editable-2026-11/1618-5452/background.png",
+    "decorations": [
+      {
+        "id": "1618:5455",
+        "name": "group_23",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5455.png",
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 1060,
+        "order": 0,
+        "isLocked": true,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5471",
+        "name": "Group",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5471-full.png",
+        "x": 401,
+        "y": 103,
+        "width": 311,
+        "height": 451,
+        "order": 1,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 401,
+          "y": 104,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1618:5476",
+        "name": "Group",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5476-full.png",
+        "x": -103,
+        "y": 422,
+        "width": 247,
+        "height": 326,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 0,
+          "y": 423,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1618:5481",
+        "name": "Rectangle [Vectorized]",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5481-full.png",
+        "x": 50,
+        "y": 9,
+        "width": 499,
+        "height": 1060,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 51,
+          "y": 9,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1618:5486",
+        "name": "Group",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5486-full.png",
+        "x": -113,
+        "y": 441,
+        "width": 164,
+        "height": 206,
+        "order": 4,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 0,
+          "y": 474,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1618:5491",
+        "name": "Group",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5491-full.png",
+        "x": 450,
+        "y": 331,
+        "width": 329,
+        "height": 264,
+        "order": 5,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 450,
+          "y": 331,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1618:5496",
+        "name": "Group",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5496-full.png",
+        "x": -286,
+        "y": 288,
+        "width": 391,
+        "height": 269,
+        "order": 6,
+        "isLocked": false,
+        "usesBoundingBox": true,
+        "previousPosition": {
+          "x": 0,
+          "y": 288,
+          "revision": 1
+        }
+      },
+      {
+        "id": "1618:5504",
+        "name": "image_19",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5504.png",
+        "x": 210,
+        "y": 708,
+        "width": 181,
+        "height": 29,
+        "order": 8,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1618:5514-top",
+        "name": "date-block-top",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5514-top.png",
+        "x": 107,
+        "y": 769,
+        "width": 387,
+        "height": 1,
+        "order": 9,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5516",
+        "name": "date-block-separator-1",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5516.png",
+        "x": 263,
+        "y": 780,
+        "width": 2,
+        "height": 45,
+        "order": 9,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 299,
+          "y": 780,
+          "revision": 0
+        }
+      },
+      {
+        "id": "1618:5514-bottom",
+        "name": "date-block-bottom",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5514-bottom.png",
+        "x": 107,
+        "y": 834,
+        "width": 387,
+        "height": 2,
+        "order": 10,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5518",
+        "name": "date-block-separator-2",
+        "source": "/templates/editable-2026-11/1618-5452/1618-5518.png",
+        "x": 342,
+        "y": 780,
+        "width": 2,
+        "height": 45,
+        "order": 10,
+        "isLocked": false,
+        "usesBoundingBox": false,
+        "previousPosition": {
+          "x": 299,
+          "y": 780,
+          "revision": 0
+        }
+      }
+    ],
+    "photoOrder": 7,
+    "artworkRevision": 2
+  },
+  "figma-final-1618-5525-v1": {
+    "background": "/templates/editable-2026-11/1618-5525/background.png",
+    "decorations": [
+      {
+        "id": "1618:5528",
+        "name": "Group 30",
+        "source": "/templates/editable-2026-11/1618-5525/1618-5528.png",
+        "usesBoundingBox": true,
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 354,
+        "order": 0,
+        "isLocked": false
+      },
+      {
+        "id": "1618:5564",
+        "name": "Group 31",
+        "source": "/templates/editable-2026-11/1618-5525/1618-5564.png",
+        "usesBoundingBox": true,
+        "x": 0,
+        "y": 706,
+        "width": 600,
+        "height": 354,
+        "order": 1,
+        "isLocked": false
+      },
+      {
+        "id": "1618:5602-top",
+        "name": "date-block-top",
+        "source": "/templates/editable-2026-11/1618-5525/1618-5602-top.png",
+        "x": 107,
+        "y": 605,
+        "width": 387,
+        "height": 1,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5604",
+        "name": "date-block-separator-1",
+        "source": "/templates/editable-2026-11/1618-5525/1618-5604.png",
+        "x": 263,
+        "y": 616,
+        "width": 2,
+        "height": 45,
+        "order": 2,
+        "previousPosition": {
+          "x": 299,
+          "y": 616,
+          "revision": 0
+        },
+        "isLocked": false
+      },
+      {
+        "id": "1618:5602-bottom",
+        "name": "date-block-bottom",
+        "source": "/templates/editable-2026-11/1618-5525/1618-5602-bottom.png",
+        "x": 107,
+        "y": 670,
+        "width": 387,
+        "height": 2,
+        "order": 3,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1618:5606",
+        "name": "date-block-separator-2",
+        "source": "/templates/editable-2026-11/1618-5525/1618-5606.png",
+        "x": 342,
+        "y": 616,
+        "width": 2,
+        "height": 45,
+        "order": 3,
+        "previousPosition": {
+          "x": 299,
+          "y": 616,
+          "revision": 0
+        },
+        "isLocked": false
+      }
+    ],
+    "artworkRevision": 1
+  },
+  "figma-final-1591-1481-v2": {
+    "background": "/templates/final-2026-11/1591-1481-v2/background.png",
+    "decorations": [
+      {
+        "id": "1615:40",
+        "name": "gold-flower",
+        "source": "/templates/final-2026-11/1591-1481-v2/flower.png",
+        "x": 0,
+        "y": 0,
+        "width": 600,
+        "height": 454,
+        "order": 0,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1597:2341",
+        "name": "rings-group",
+        "source": "/templates/final-2026-11/1591-1481-v2/rings-group.png",
+        "x": 170,
+        "y": 254,
+        "width": 226.0956573486328,
+        "height": 211.30435180664062,
+        "order": 1,
+        "isLocked": false,
+        "usesBoundingBox": true
+      },
+      {
+        "id": "1616:93-top",
+        "name": "date-block-top",
+        "source": "/templates/final-2026-11/1591-1481-v2/date-border-full.png",
+        "x": 107,
+        "y": 829.267578125,
+        "width": 386.5640869140625,
+        "height": 0.5538167357444763,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1616:95",
+        "name": "date-separator-1",
+        "source": "/templates/final-2026-11/1591-1481-v2/separator.svg",
+        "x": 260.743096,
+        "y": 843.334524,
+        "width": 1.2184,
+        "height": 38.3241,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1616:97",
+        "name": "date-separator-2",
+        "source": "/templates/final-2026-11/1591-1481-v2/separator.svg",
+        "x": 400.447686,
+        "y": 843.334524,
+        "width": 1.2184,
+        "height": 38.3241,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      },
+      {
+        "id": "1616:93-bottom",
+        "name": "date-block-bottom",
+        "source": "/templates/final-2026-11/1591-1481-v2/date-border-full.png",
+        "x": 107,
+        "y": 895.171769,
+        "width": 386.5640869140625,
+        "height": 0.5538167357444763,
+        "order": 2,
+        "isLocked": false,
+        "usesBoundingBox": false
+      }
+    ],
+    "artworkRevision": 1
+  }
+}

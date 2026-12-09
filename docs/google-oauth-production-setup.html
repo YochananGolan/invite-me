@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Meet-M — Google Sign-In: Production Setup</title>
+    <style>
+      :root { --ink: #1a1a1a; --muted: #555; --blue: #006ea4; --line: #e0e0e0; }
+      * { box-sizing: border-box; }
+      body {
+        font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        color: var(--ink);
+        line-height: 1.5;
+        font-size: 12.5px;
+        margin: 0;
+        padding: 32px 40px;
+      }
+      h1 { font-size: 22px; margin: 0 0 4px; color: var(--blue); }
+      h2 {
+        font-size: 15px;
+        margin: 22px 0 8px;
+        padding-bottom: 4px;
+        border-bottom: 2px solid var(--blue);
+      }
+      h3 { font-size: 13px; margin: 14px 0 4px; }
+      p { margin: 6px 0; }
+      .sub { color: var(--muted); margin: 0 0 10px; font-size: 12px; }
+      ol, ul { margin: 6px 0 10px; padding-left: 22px; }
+      li { margin: 4px 0; }
+      code {
+        background: #f4f6f8;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 1px 5px;
+        font-family: Consolas, Menlo, monospace;
+        font-size: 11.5px;
+        word-break: break-all;
+      }
+      .box {
+        background: #f8fafb;
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--blue);
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin: 10px 0;
+      }
+      .warn { border-left-color: #c70700; background: #fdf5f5; }
+      .note { color: var(--muted); font-size: 11.5px; }
+      table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 11.5px; }
+      th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+      th { background: #f4f6f8; }
+      .footer { margin-top: 26px; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10.5px; }
+      .pill { display: inline-block; background: var(--blue); color: #fff; font-size: 10px; padding: 1px 8px; border-radius: 10px; vertical-align: middle; }
+    </style>
+  </head>
+  <body>
+    <h1>Google Sign-In — Production Setup <span class="pill">Meet-M</span></h1>
+    <p class="sub">
+      How to enable "Sign in with Google" on your own Google and Supabase accounts for the
+      live site. One-time setup, no coding. Set aside ~20 minutes.
+    </p>
+
+    <div class="box">
+      <strong>What you need before you start</strong>
+      <ul>
+        <li>A Google account with access to <code>console.cloud.google.com</code>.</li>
+        <li>Access to your project's <strong>Supabase</strong> dashboard.</li>
+        <li>Your live website address (your production domain), e.g.
+          <code>https://your-domain.com</code>.</li>
+        <li>Your <strong>Supabase project reference</strong> — the code in your Supabase
+          dashboard URL: <code>https://supabase.com/dashboard/project/&lt;PROJECT_REF&gt;</code>.
+          You will reuse <code>&lt;PROJECT_REF&gt;</code> below.</li>
+      </ul>
+    </div>
+
+    <h2>Part 1 — Google Cloud Console</h2>
+
+    <h3>1. Create / select a project</h3>
+    <ol>
+      <li>Go to <code>https://console.cloud.google.com/</code> and sign in.</li>
+      <li>Top-left, open the project picker and click <strong>New Project</strong>.
+        Name it (e.g. <em>Meet-M</em>) and <strong>Create</strong>. Make sure it is the
+        selected project.</li>
+    </ol>
+
+    <h3>2. Configure the consent screen (branding)</h3>
+    <ol>
+      <li>Open <strong>Google Auth Platform</strong> (search "OAuth consent screen" in the
+        top search bar).</li>
+      <li>Under <strong>Branding</strong>, set the <strong>App name</strong> (e.g.
+        <em>Meet-M</em>), a <strong>User support email</strong>, and a
+        <strong>Developer contact email</strong>. Save.</li>
+      <li>Under <strong>Audience</strong>, set the user type to <strong>External</strong>.</li>
+    </ol>
+
+    <h3>3. Create the OAuth client</h3>
+    <ol>
+      <li>Open <strong>Clients</strong> → <strong>Create client</strong>.</li>
+      <li><strong>Application type:</strong> <strong>Web application</strong>.</li>
+      <li>Give it a name (e.g. <em>meet-m-web</em>).</li>
+      <li>Under <strong>Authorized redirect URIs</strong> → <strong>Add URI</strong>, paste
+        your Supabase callback (replace <code>&lt;PROJECT_REF&gt;</code> with your real ref):
+        <div class="box"><code>https://&lt;PROJECT_REF&gt;.supabase.co/auth/v1/callback</code></div>
+        No trailing slash, path must be exactly <code>/auth/v1/callback</code>.</li>
+      <li>Click <strong>Create</strong>. Copy the <strong>Client ID</strong> and
+        <strong>Client Secret</strong> shown — you need both in Part 2.</li>
+    </ol>
+
+    <h3>4. Publish the app (required for real users)</h3>
+    <div class="box warn">
+      <p style="margin-top:0"><strong>This step is what makes Google login work for the
+        public.</strong> A new Google app starts in <strong>Testing</strong> mode, where only
+        pre-approved "Test users" can sign in — everyone else is rejected.</p>
+      <ol style="margin-bottom:0">
+        <li>In <strong>Google Auth Platform → Audience</strong>, find
+          <strong>Publishing status</strong>.</li>
+        <li>Click <strong>Publish app</strong> and confirm, moving it from
+          <strong>Testing</strong> to <strong>In production</strong>.</li>
+        <li>For the basic email/profile sign-in Meet-M uses, Google does not require a formal
+          verification review; if Google shows an "unverified app" notice, users can still
+          continue, and you may complete verification later from the same screen.</li>
+      </ol>
+    </div>
+
+    <h2>Part 2 — Supabase Dashboard</h2>
+
+    <h3>5. Enable the Google provider</h3>
+    <ol>
+      <li>Open your project at
+        <code>https://supabase.com/dashboard/project/&lt;PROJECT_REF&gt;</code>.</li>
+      <li>Go to <strong>Authentication → Sign In / Providers</strong>.</li>
+      <li>Open <strong>Google</strong> and turn on <strong>Enable Sign in with Google</strong>.</li>
+      <li>Paste the <strong>Client ID</strong> and <strong>Client Secret</strong> from Part 1.</li>
+      <li>Confirm the <strong>Callback URL</strong> Supabase shows here matches the redirect URI
+        you entered in Google (they must be identical). Click <strong>Save</strong>.</li>
+    </ol>
+
+    <h3>6. Set the URL configuration</h3>
+    <ol>
+      <li>Go to <strong>Authentication → URL Configuration</strong>.</li>
+      <li><strong>Site URL</strong>: your live site address, e.g.
+        <code>https://your-domain.com</code>. Save changes.</li>
+      <li><strong>Redirect URLs</strong> → <strong>Add URL</strong>:
+        <div class="box"><code>https://your-domain.com/**</code></div>
+        The <code>/**</code> allows the app's own return path
+        (<code>/auth/callback</code>) to be accepted. Save.</li>
+    </ol>
+
+    <h2>Part 3 — Verify</h2>
+    <ol>
+      <li>Open your live site and start the login popup.</li>
+      <li>Click <strong>Sign up / Sign in with Google</strong>.</li>
+      <li>You should be sent to Google, pick an account, and return to the site signed in.</li>
+    </ol>
+
+    <h2>Values at a glance</h2>
+    <table>
+      <tr><th>Where</th><th>Field</th><th>Value</th></tr>
+      <tr><td>Google Cloud → Clients</td><td>Authorized redirect URI</td>
+        <td><code>https://&lt;PROJECT_REF&gt;.supabase.co/auth/v1/callback</code></td></tr>
+      <tr><td>Supabase → Providers → Google</td><td>Client ID / Secret</td>
+        <td>From the Google OAuth client</td></tr>
+      <tr><td>Supabase → URL Configuration</td><td>Site URL</td>
+        <td><code>https://your-domain.com</code></td></tr>
+      <tr><td>Supabase → URL Configuration</td><td>Redirect URL</td>
+        <td><code>https://your-domain.com/**</code></td></tr>
+    </table>
+
+    <div class="box warn">
+      <strong>Keep the Client Secret private.</strong> It belongs only in the Supabase
+      provider settings. Never put it in email, documents, or source code. If it leaks,
+      reset it in Google Cloud → Clients and paste the new one into Supabase.
+    </div>
+
+    <div class="footer">
+      Meet-M — Google Sign-In production setup. Production configuration only.
+      The app code (the Google button and the <code>/auth/callback</code> handler) is already
+      built; this document covers only the one-time account setup you perform in the Google
+      and Supabase dashboards.
+    </div>
+  </body>
+</html>

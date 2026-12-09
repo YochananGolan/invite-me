@@ -1,0 +1,255 @@
+@import 'tailwindcss';
+
+@theme inline {
+  /* Brand / primary */
+  --color-primary: #006ea4;
+  --color-primary-dark: #005179;
+  /* Accent / secondary */
+  --color-accent: #de2a6b;
+  --color-accent-light: #ff82a9;
+  --color-accent-dark: #8f0436;
+  --color-accent-darker: #c71d5a;
+  /* Status */
+  --color-success: #2e873e;
+  --color-error: #dd343a;
+  --color-danger: #c70700;
+  /* Neutrals */
+  --color-neutral-900: #000000;
+  --color-neutral-600: #707070;
+  --color-neutral-300: #d3d3d3;
+  --color-neutral-200: #eeecec;
+  --color-neutral-0: #ffffff;
+
+  /* Heebo via next/font (--font-heebo set on <html> in layout.tsx).
+     inline so font-sans emits the var reference directly. */
+  --font-sans: var(--font-heebo), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Assistant via next/font (--font-assistant set on <html> in layout.tsx).
+     Exposes a `font-assistant` utility for the contact intro + guides captions. */
+  --font-assistant: var(--font-assistant), ui-sans-serif, system-ui, sans-serif;
+
+  /* Kaushan Script via next/font (--font-kaushan set on <html> in layout.tsx).
+     Exposes a `font-kaushan` utility for the footer "meet" wordmark badge. */
+  --font-kaushan: var(--font-kaushan), ui-serif, cursive;
+
+  /* Type scale 14/16/18 at line-height 1 (Figma 100%). */
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1;
+  --text-base: 1rem;
+  --text-base--line-height: 1;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1;
+
+  /* Responsive foundation — named breakpoint tokens (see
+     docs/responsive-foundation.md).
+
+     md = 768px is the single product desktop/mobile switch point. It matches
+     the Tailwind v4 default `md` AND the auth modal's runtime query
+     `(min-width: 768px)` / the `useBreakpoint` hook, so naming it here is
+     documentation only: every existing `md:` utility already resolves to
+     48rem, so this does NOT move any switch point.
+
+     `mobile` (360px) and `desktop` (1920px) are the Figma design-frame widths
+     (mobile / desktop art-boards), NOT switch points. They are named for
+     reference and do not repoint any in-use utility. Do not add sm/lg/xl
+     overrides here — that would change in-use boundaries. */
+  --breakpoint-md: 48rem; /* 768px — product desktop/mobile switch */
+  --breakpoint-mobile: 22.5rem; /* 360px — Figma mobile art-board width */
+  --breakpoint-desktop: 120rem; /* 1920px — Figma desktop art-board width */
+
+  /* Section shadow. */
+  --shadow-section: 0 0 15px 0 rgb(0 0 0 / 0.12);
+
+  /* Drawer + toast animations (ported from tailwind.config.ts). */
+  --animate-drawer-in-end: drawer-in-end 0.2s ease-out;
+  --animate-drawer-out-end: drawer-out-end 0.15s ease-in;
+  --animate-drawer-in-start: drawer-in-start 0.2s ease-out;
+  --animate-drawer-out-start: drawer-out-start 0.15s ease-in;
+  --animate-toast-in: toast-in 0.2s ease-out;
+  --animate-toast-out: toast-out 0.15s ease-in;
+  /* Bottom-sheet (mobile OTP / full-name) slide-up, mirroring the drawer. */
+  --animate-sheet-in: sheet-in 0.2s ease-out;
+  --animate-sheet-out: sheet-out 0.15s ease-in;
+
+  /* Standalone `translate` property preserved verbatim (NOT transform),
+     so the slide does not clobber other transforms. */
+  @keyframes drawer-in-end {
+    from {
+      translate: 100% 0;
+    }
+  }
+  @keyframes drawer-out-end {
+    to {
+      translate: 100% 0;
+    }
+  }
+  @keyframes drawer-in-start {
+    from {
+      translate: -100% 0;
+    }
+  }
+  @keyframes drawer-out-start {
+    to {
+      translate: -100% 0;
+    }
+  }
+  @keyframes toast-in {
+    from {
+      opacity: 0;
+      translate: 0 100%;
+    }
+  }
+  @keyframes toast-out {
+    to {
+      opacity: 0;
+      translate: 0 100%;
+    }
+  }
+  @keyframes sheet-in {
+    from {
+      translate: 0 100%;
+    }
+  }
+  @keyframes sheet-out {
+    to {
+      translate: 0 100%;
+    }
+  }
+}
+
+@layer base {
+  body {
+    /* Heebo via next/font. Tight token line-heights are for
+       headings/labels; body copy needs a readable line-height. */
+    @apply font-sans;
+    line-height: 1.5;
+  }
+}
+
+@layer components {
+  .editor-range {
+    height: 16px;
+    cursor: pointer;
+    appearance: none;
+    background: transparent;
+  }
+
+  .editor-range::-webkit-slider-runnable-track {
+    height: 1px;
+    background: var(--color-primary);
+  }
+
+  .editor-range::-webkit-slider-thumb {
+    width: 16px;
+    height: 16px;
+    margin-top: -7.5px;
+    appearance: none;
+    border: 1px solid var(--color-primary);
+    border-radius: 9999px;
+    background: white;
+  }
+
+  .editor-range::-moz-range-track {
+    height: 1px;
+    background: var(--color-primary);
+  }
+
+  .editor-range::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border: 1px solid var(--color-primary);
+    border-radius: 9999px;
+    background: white;
+  }
+
+  .editor-zoom-range::-webkit-slider-runnable-track {
+    height: 2px;
+  }
+
+  .editor-zoom-range::-webkit-slider-thumb {
+    margin-top: -7px;
+  }
+
+  .editor-zoom-range::-moz-range-track {
+    height: 2px;
+  }
+
+  .editor-hue-range,
+  .editor-opacity-range {
+    height: 12px;
+    border-radius: 9999px;
+    appearance: none;
+  }
+
+  .editor-hue-range {
+    background: linear-gradient(to right, red, yellow, lime, cyan, blue, magenta, red);
+  }
+
+  .editor-opacity-range {
+    background-color: #e0e0e0;
+  }
+
+  .editor-hue-range::-webkit-slider-thumb,
+  .editor-opacity-range::-webkit-slider-thumb {
+    width: 16px;
+    height: 16px;
+    appearance: none;
+    border: 2px solid white;
+    border-radius: 9999px;
+    background: var(--color-primary);
+  }
+
+  .editor-hue-range::-moz-range-thumb,
+  .editor-opacity-range::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border: 2px solid white;
+    border-radius: 9999px;
+    background: var(--color-primary);
+  }
+
+  /* One continuous, fading light texture behind public headers and content. */
+  .public-page-backdrop {
+    background-image: url('/nav/header-lights.png');
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: max(100%, 768px) auto;
+    mask-image: linear-gradient(to bottom, black 0%, black 12%, transparent 100%);
+    opacity: 0.57;
+  }
+
+  .public-mobile-header-texture {
+    background-image: url('/nav/header-lights.png');
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: 100% 154.877px;
+    mask-image: linear-gradient(to bottom, black, transparent 102px);
+    opacity: 0.57;
+  }
+
+  @media (width < 48rem) {
+    .public-page-backdrop {
+      background-size: 100% 154.877px;
+      mask-image: linear-gradient(to bottom, black, transparent 102px);
+    }
+  }
+
+  /* Keep section edges aligned while preserving the approved 1570px desktop frame. */
+  .page-container {
+    --page-gutter: clamp(15px, 2vw, 32px);
+    width: min(1570px, calc(100% - 2 * var(--page-gutter)));
+    margin-inline: auto;
+  }
+
+  .page-container-from-tablet {
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  @media (min-width: 48rem) {
+    .page-container-from-tablet {
+      --page-gutter: clamp(15px, 2vw, 32px);
+      width: min(1570px, calc(100% - 2 * var(--page-gutter)));
+    }
+  }
+}

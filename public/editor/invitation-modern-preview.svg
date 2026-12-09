@@ -1,0 +1,16 @@
+<svg width="1064" height="1479" viewBox="0 0 1064 1479" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1064" height="1479" fill="#F7F4EC"/>
+  <rect x="29" y="29" width="1006" height="1421" stroke="#1F4654" stroke-width="3"/>
+  <rect x="43" y="43" width="978" height="1393" stroke="#B58B5A" stroke-width="1.5"/>
+  <path d="M532 76V138M501 107H563" stroke="#B58B5A" stroke-width="2"/>
+  <circle cx="532" cy="107" r="40" stroke="#B58B5A" stroke-width="2"/>
+  <path d="M145 245H367M697 245H919M145 760H919M145 1340H919" stroke="#B58B5A" stroke-width="2"/>
+  <path d="M112 112H255M112 112V255M952 112H809M952 112V255M112 1367H255M112 1367V1224M952 1367H809M952 1367V1224" stroke="#1F4654" stroke-width="2"/>
+  <text x="532" y="290" fill="#1F4654" font-family="Georgia,serif" font-size="35" letter-spacing="7" text-anchor="middle">THE WEDDING OF</text>
+  <text x="532" y="460" fill="#1F4654" font-family="Georgia,serif" font-size="83" text-anchor="middle">Emma &amp; John</text>
+  <text x="532" y="890" fill="#1F4654" font-family="Georgia,serif" font-size="46" text-anchor="middle">07 · 02 · 2026</text>
+  <text x="532" y="1000" fill="#1F4654" font-family="Georgia,serif" font-size="37" text-anchor="middle">THE CELEBRATION</text>
+  <text x="532" y="1065" fill="#B58B5A" font-family="Georgia,serif" font-size="31" text-anchor="middle">AT SEVEN IN THE EVENING</text>
+  <path d="M156 1090C225 1154 282 1161 345 1136M908 1090C839 1154 782 1161 719 1136" stroke="#B58B5A" stroke-width="2"/>
+  <circle cx="532" cy="1340" r="6" fill="#B58B5A"/>
+</svg>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Meet-M — Phone (SMS) Login: Production Setup</title>
+    <style>
+      :root { --ink: #1a1a1a; --muted: #555; --blue: #006ea4; --red: #c70700; --line: #e0e0e0; }
+      * { box-sizing: border-box; }
+      body {
+        font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        color: var(--ink); line-height: 1.5; font-size: 12.5px; margin: 0; padding: 32px 40px;
+      }
+      h1 { font-size: 22px; margin: 0 0 4px; color: var(--blue); }
+      h2 { font-size: 15px; margin: 22px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--blue); }
+      h3 { font-size: 13px; margin: 14px 0 4px; }
+      p { margin: 6px 0; }
+      .sub { color: var(--muted); margin: 0 0 10px; font-size: 12px; }
+      ol, ul { margin: 6px 0 10px; padding-left: 22px; }
+      li { margin: 4px 0; }
+      code {
+        background: #f4f6f8; border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px;
+        font-family: Consolas, Menlo, monospace; font-size: 11.5px; word-break: break-all;
+      }
+      .box { background: #f8fafb; border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: 6px; padding: 10px 14px; margin: 10px 0; }
+      .warn { border-left-color: var(--red); background: #fdf5f5; }
+      .note { color: var(--muted); font-size: 11.5px; }
+      table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 11.5px; }
+      th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+      th { background: #f4f6f8; }
+      .footer { margin-top: 26px; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10.5px; }
+      .pill { display: inline-block; background: var(--blue); color: #fff; font-size: 10px; padding: 1px 8px; border-radius: 10px; vertical-align: middle; }
+    </style>
+  </head>
+  <body>
+    <h1>Phone (SMS) Login — Production Setup <span class="pill">Meet-M</span></h1>
+    <p class="sub">
+      How to enable "sign in with a phone number + SMS code" on the live site, on your own
+      accounts. One-time setup, no coding. The app code already handles the whole flow (send
+      code → verify code → sign in); you only configure the SMS provider and the safety limits.
+    </p>
+
+    <div class="box warn">
+      <strong>Read this first — SMS costs money and must be rate-limited.</strong>
+      Every "send code" is a paid SMS. Before you point real users at phone login you MUST set
+      the rate limits in Section&nbsp;3. Skipping them leaves the login open to abuse that can run
+      up a large bill. This is not optional.
+    </div>
+
+    <div class="box">
+      <strong>What you need before you start</strong>
+      <ul>
+        <li>Access to your project's <strong>Supabase</strong> dashboard.</li>
+        <li>An account with an <strong>SMS provider that Supabase supports</strong> —
+          Twilio (recommended), Twilio Verify, MessageBird, or Vonage.</li>
+        <li>Your live website address (production domain).</li>
+      </ul>
+      <p class="note">Note: the SMS service used for guest-invitation messages (ActiveTrail) is a
+        bulk/marketing sender and is <strong>not</strong> an OTP provider — it cannot be used for
+        login codes and is not in Supabase's supported list. Login needs a dedicated OTP provider.</p>
+    </div>
+
+    <h2>Part 1 — Create the SMS provider account</h2>
+    <p>Using <strong>Twilio</strong> as the recommended example:</p>
+    <ol>
+      <li>Create a Twilio account and complete verification.</li>
+      <li>Get a phone number / Messaging Service able to send SMS to <strong>Israel (+972)</strong>.</li>
+      <li>From the Twilio console, copy the credentials Supabase needs:
+        <strong>Account SID</strong>, <strong>Auth Token</strong>, and a
+        <strong>Message Service SID</strong> (or a sender number).</li>
+      <li>Confirm Israel (+972) is an enabled destination (Twilio Geo-Permissions / Messaging
+        Geographic Permissions).</li>
+    </ol>
+    <p class="note">MessageBird / Vonage work the same way — create the account, get the sending
+      credentials, enable +972. The Supabase steps below are identical; only the field names differ.</p>
+
+    <h2>Part 2 — Enable the Phone provider in Supabase</h2>
+    <ol>
+      <li>Supabase Dashboard → <strong>Authentication → Sign In / Providers → Phone</strong>.</li>
+      <li>Turn on <strong>Enable Phone provider</strong>.</li>
+      <li>Choose your <strong>SMS provider</strong> (e.g. Twilio) and paste its credentials
+        (Account SID, Auth Token, Message Service SID). These live in Supabase, never in the app.</li>
+      <li>Keep <strong>SMS OTP Length = 6</strong> and <strong>SMS OTP Expiry = 60s</strong>
+        (the app expects a 6-digit code).</li>
+      <li>Leave the message template as the code template (e.g. <code>Your code is {{ .Code }}</code>).</li>
+      <li>Click <strong>Save</strong>.</li>
+    </ol>
+    <p class="note">No app environment variable is needed — like OAuth, the provider keys live only
+      in the Supabase dashboard.</p>
+
+    <h2>Part 3 — Rate limits &amp; spend cap (REQUIRED)</h2>
+    <div class="box warn">
+      Set BOTH of these before real users can log in. They are the only thing standing between a
+      scripted abuser and a large SMS bill.
+    </div>
+    <h3>3a. Supabase rate limits (the authoritative backstop)</h3>
+    <ol>
+      <li>Supabase Dashboard → <strong>Authentication → Rate Limits</strong>.</li>
+      <li>Set a conservative <strong>SMS / OTP messages per hour</strong> cap.</li>
+      <li>Set the <strong>minimum interval between OTP requests</strong> for the same number.</li>
+      <li>Start low (only a few OTP sends per hour per number) and raise later only if genuine
+        usage needs it.</li>
+    </ol>
+    <h3>3b. Provider spend cap (a second ceiling)</h3>
+    <ol>
+      <li>In the SMS provider dashboard (e.g. Twilio → Usage / Billing), set a
+        <strong>usage trigger / spend alert</strong> and, if available, a hard spend cap.</li>
+    </ol>
+    <p class="note">The app also disables the "resend code" link for 60 seconds after each send,
+      but that is a convenience guard only — the Supabase and provider limits above are the real
+      protection.</p>
+
+    <h2>Part 4 — Verify</h2>
+    <ol>
+      <li>On the live site, open the login popup and enter a real Israeli mobile number.</li>
+      <li>You should receive an SMS code within a few seconds; enter it to sign in.</li>
+      <li>(Optional, before going live) use Supabase → Phone → <strong>Test OTP</strong> to register
+        a fixed test number + code and exercise the flow without sending a real SMS.</li>
+    </ol>
+
+    <h2>Values at a glance</h2>
+    <table>
+      <tr><th>Where</th><th>What</th></tr>
+      <tr><td>SMS provider dashboard (e.g. Twilio)</td><td>Account SID, Auth Token, Message Service SID; +972 enabled; spend cap</td></tr>
+      <tr><td>Supabase → Providers → Phone</td><td>Enable + paste provider credentials; OTP length 6, expiry 60s</td></tr>
+      <tr><td>Supabase → Authentication → Rate Limits</td><td>SMS-per-hour cap + min interval between OTP requests (REQUIRED)</td></tr>
+    </table>
+
+    <div class="box warn">
+      <strong>Keep provider credentials private.</strong> The Auth Token / API keys belong only in
+      the Supabase dashboard — never in email, documents, or source code. If one leaks, rotate it in
+      the provider console and paste the new value into Supabase.
+    </div>
+
+    <div class="footer">
+      Meet-M — Phone (SMS) login production setup. Production configuration only. The app code (the
+      phone field, the SMS-code screen, send/verify, and the 60-second resend cooldown) is already
+      built; this document covers only the one-time account setup and the mandatory rate limits you
+      configure in the SMS-provider and Supabase dashboards.
+    </div>
+  </body>
+</html>

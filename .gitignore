@@ -1,21 +1,48 @@
+# Backups
+*.bak
+
+# Dependencies
 node_modules/
+.pnpm-store/
+
+# Build output
 .next/
+dist/
 
-# Environment variables - NEVER commit these!
-.env
-.env.local
-.env*.local
+# Git worktrees (migration/feature worktrees live here, never committed)
+.worktrees/
 
-# Temp files
-NUL
+# pnpm is not used (project is on npm); ignore any stray pnpm lockfile
+pnpm-lock.yaml
 
-# Playwright
+# Test & coverage output
+coverage/
 test-results/
 playwright-report/
-.auth/
+blob-report/
+.playwright/
+/playwright/.cache/
 
-# IDE and editor files
-.claude/
-.cursor/
+# TypeScript incremental build info
+*.tsbuildinfo
 
-.vercel
+# Next generated types
+next-env.d.ts
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Personal onboarding checklist (not for the repo)
+docs/access-requirements.md
+# Client-facing access request doc (not for the repo)
+Meet-M-Access-Request.docx
+
+# Logs
+*.log
+supabase/.temp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
